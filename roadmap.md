@@ -12,4 +12,6 @@ check mark | work completed
 - [ ] remove yarn
 - [ ] split file
 - [x] 💪 add test
+  - [x] unit test
+  - [ ] e2e test
 
