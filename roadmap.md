@@ -9,7 +9,7 @@ check mark | work completed
 
 
 
--[] remove yarn
--[] split file
--[] 💪 add test
+[x] remove yarn
+[ ] split file
+[ ] 💪 add test
 
