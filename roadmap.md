@@ -11,6 +11,8 @@ check mark | work completed
 
 - [ ] remove yarn
 - [ ] split file
+  - [x] 💪 App Panel 
+  - [ ] Setting Panel
 - [x] 💪 add test
   - [x] unit test
   - [ ] e2e test
