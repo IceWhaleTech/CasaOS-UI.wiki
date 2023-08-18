@@ -8,7 +8,7 @@ check mark | work completed
 💪 | stretch goal
 
 
-road 1.
+road 1. (You can contribute to this.)
 - [ ] remove yarn
 - [ ] 🏃 split file
   - [x] 🏃 App Panel 
