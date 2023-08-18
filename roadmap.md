@@ -29,6 +29,7 @@ road 1. (You can contribute to this.)
     - [ ] App Setting
     - [ ] Installation Progress
     - [ ] App Import
+
 road 2.
 - [x] 🏃 migrate to vue3+TS
 - [ ] split App Panel to alone project.
